@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12/5 口說演練　我的發表稿與操作筆記</title>
+<style>
+:root{--y:#FFCD2E;--ink:#141414;--red:#E8452C;--cream:#FFFDF6;--teal:#D9F5EF;--pink:#FFE1EA;--grey:#555}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","PingFang TC","Noto Sans JP","Noto Sans TC","Microsoft JhengHei","Yu Gothic",sans-serif;font-size:16px;line-height:1.6;
+ background-color:var(--y);background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.05) 0 1px,transparent 1px 9px),repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 1px,transparent 1px 9px)}
+.awning{height:34px;background:radial-gradient(circle at 24px 0,var(--red) 22px,transparent 23px) 0 0/48px 34px repeat-x,radial-gradient(circle at 48px 0,var(--cream) 22px,transparent 23px) 0 0/48px 34px repeat-x;border-bottom:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px 80px}
+h1{font-size:28px;margin:22px 0 4px;line-height:1.3}
+h1 small{display:block;font-size:14px;font-weight:600;color:var(--grey);margin-top:4px}
+.card{background:var(--cream);border:2.5px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);padding:16px 18px;margin:18px 0}
+.card h2{margin:0 0 6px;font-size:20px}
+.card h2 span{display:inline-block;background:var(--red);color:#fff;border:2px solid var(--ink);border-radius:999px;padding:0 12px;margin-right:8px;font-size:15px}
+.hint{font-size:13.5px;color:var(--grey);margin:2px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 14px}
+label{display:block;font-weight:700;font-size:14px}
+input[type=text],select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 10px;margin-top:3px}
+textarea{resize:vertical;line-height:1.8}
+textarea.read{background:#FFF9DD;font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}
+.chip{font:inherit;font-size:14px;line-height:1.35;background:var(--teal);border:2px solid var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;text-align:left;box-shadow:2px 2px 0 var(--ink)}
+.chip:hover{background:#b9ece1}.chip:active{transform:translate(2px,2px);box-shadow:none}
+.chip.full{background:var(--pink);border-radius:12px}
+.chip.full:hover{background:#ffc8d9}
+.chips-title{font-size:13px;font-weight:700;margin-top:8px}
+.bar{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;border-radius:0 0 14px 14px;padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+.bar b{color:var(--y)}
+.bar .sp{flex:1}
+.btn{font:inherit;font-size:14px;font-weight:700;background:var(--y);color:var(--ink);border:2px solid var(--ink);border-radius:10px;padding:5px 12px;cursor:pointer}
+.btn:hover{background:#ffe27a}
+.btn.ghost{background:#fff}
+.small{font-size:13px;color:var(--grey)}
+.count{text-align:right;font-size:12.5px;color:var(--grey)}
+table.op{width:100%;border-collapse:collapse;font-size:14.5px}
+table.op th{background:var(--ink);color:var(--y);padding:6px 8px;text-align:left}
+table.op td{padding:5px 6px;border-bottom:1.5px solid #ccc;vertical-align:top}
+table.op td input{margin-top:0;font-size:14.5px;padding:6px 8px}
+table.op td.t{white-space:nowrap;font-weight:700;width:96px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20}
+#toast.on{opacity:1}
+.note{background:var(--teal);border:2px dashed var(--ink);border-radius:12px;padding:8px 12px;font-size:14px;margin:10px 0}
+#printView{display:none}
+@media (max-width:640px){h1{font-size:23px}.chip{font-size:13px}table.op td.t{width:auto}}
+@media print{
+ body{background:#fff!important;font-size:12pt}
+ body>*:not(#printView){display:none!important}
+ #printView{display:block}
+ #printView h1{font-size:18pt;margin:0 0 4pt}
+ #printView h2{font-size:13pt;margin:12pt 0 3pt;border-bottom:1.5pt solid #000;padding-bottom:2pt}
+ #printView p{margin:0 0 3pt;white-space:pre-wrap;line-height:1.9}
+ #printView .rd{color:#444;font-size:10.5pt}
+ #printView table{border-collapse:collapse;width:100%;font-size:10.5pt}
+ #printView td,#printView th{border:1pt solid #000;padding:3pt 5pt;vertical-align:top;text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="awning"></div>
+<div class="wrap">
+ <h1>我的發表稿與操作筆記<small>12/5 口說演練　東吳大學日語導覽人員培訓課程　／　不用交給老師，存成檔案自己留著用</small></h1>
+
+ <div class="bar" id="bar">
+  <span>發表稿共 <b id="chars">0</b> 字　預估約 <b id="mins">0</b> 分（目標 5〜7 分）</span>
+  <span id="blanks" class="small" style="color:#ffd">　</span>
+  <span class="sp"></span>
+  <button class="btn" id="bTxt">下載文字檔</button>
+  <button class="btn" id="bPdf">列印／存成 PDF</button>
+  <button class="btn ghost" id="bCopy">複製全文</button>
+ </div>
+
+ <div class="card">
+  <h2>基本資料</h2>
+  <div class="grid">
+   <label>組別（數字，例：1）<input type="text" id="b_group" placeholder="1"></label>
+   <label>主題標語（キャッチコピー）<input type="text" id="b_catch" placeholder="食べて、歩いて、士林！"></label>
+   <label>我的名字<input type="text" id="b_name"></label>
+   <label>我負責<select id="b_role"><option value="both">發表＋操作（全部顯示）</option><option value="speaker">發表者</option><option value="operator">操作者</option></select></label>
+  </div>
+  <div class="note">使用方法：先在上面填「組別」和「標語」。下面每個段落，<b>點一下藍綠色的句子</b>，它就會放進你<u>最後點過的那個輸入欄</u>（組別和標語會自動帶入），再把（　）換成自己的內容。粉紅色的是整段範本。不規定寫幾句，也不用全部使用。
+  例句和讀音在「12-5_上課內容.html」可以查。寫的內容會自動存在這台電腦的這個瀏覽器裡（換電腦或換瀏覽器就看不到，所以寫完請按上面的「下載文字檔」或「列印／存成 PDF」）。</div>
+ </div>
+
+ <div id="speakerArea"></div>
+
+ <div class="card" id="opCard">
+  <h2><span>操作</span>操作者的筆記</h2>
+  <p class="hint">操作者坐在電腦前，畫面會顯示在大螢幕上。把「發表者說到哪句話就換畫面」寫下來，兩人一起走一遍。</p>
+  <div style="overflow-x:auto"><table class="op"><thead><tr><th>時間</th><th>段落</th><th>聽到這句話就動作（發表者的暗號）</th><th>我要做的事</th><th>我要說的一句話</th></tr></thead><tbody id="opBody"></tbody></table></div>
+  <div class="chips-title">點一下放進最後點過的欄位：</div>
+  <div class="chips" id="opChips"></div>
+ </div>
+
+ <p class="small" style="text-align:center"><button class="btn ghost" id="bClear">清除全部內容</button></p>
+</div>
+<div id="toast"></div>
+<div id="printView"></div>
+
+<script>
+(function(){
+'use strict';
+/* ====== 資料：各段落與可點的文型 ====== */
+var SECTIONS=[
+ {id:'s1',stage:true,badge:'①',title:'開場',hint:'先打招呼、說第幾組和主題標語，再說今天要介紹士林。可以先點粉紅色整段範本，再改成自己的說法。',
+  full:[
+   '皆さま、こんにちは！\n第{組}グループです。\nテーマは「{標語}」です。\n今日は、士林をご紹介します。\nよろしくお願いします！',
+   '皆さま、こんにちは！\nテーマは「{標語}」です。\nこのタイトルから、どんなイメージが浮かびますか？\n今日は、士林をご紹介します。',
+   '皆さま、こんにちは！\n日本から友達が来たら、どこに連れて行きたいですか？\n私のおすすめは、士林です！\nテーマは「{標語}」です。'],
+  fullNames:['① 打招呼型','② 提問型','③ 情境型'],
+  chips:['皆さま、こんにちは！','第{組}グループです。','テーマは「{標語}」です。','今日は、士林をご紹介します。','私は（名前）です。','よろしくお願いします！']},
+ {id:'s2',stage:true,badge:'②',title:'景點介紹（這是怎樣的地方）',hint:'接在開場後面。用 1〜3 句說明這個地方在哪裡、有什麼特色。',
+  chips:['それでは、まず（場所名）がどんな場所なのか、見てみましょう！','（場所名）は、（場所）にあります。','（場所名）は、（特色）で有名です。','（場所名）は、（駅）から（近いです／歩いて〇分です）。','（場所名）は、昔、（　　）でした。今は（　　）です。','ここには、（もの）がたくさんあります。','（場所名）には、（もの）や（もの）があります。','（場所名）は、（人）に人気があります。','（場所名）は、（地名）にあります。']},
+ {id:'s3',stage:true,badge:'③',title:'環景導覽（邊看畫面邊說明）',hint:'操作者動畫面，發表者配合說明。換下一個地點時，用「轉場」的句子告訴操作者與聽眾。',
+  chips:['それでは、実際に360度の画面で、（場所名）を歩いてみましょう！','前のスクリーンをご覧ください。','右にドラッグすると、（もの）が見えます。','このマークをクリックしてください。説明が出ます。','まず、（もの）を見てください。次に、（もの）を見てください。','ここは、（もの）がたくさんあって、（形容詞）です。','（方向）に（もの）があります。','次は、（場所名）へ行きます。','ここが（場所名）です。','続いて、もう一つの場所をご紹介します。画面を切り替えます。']},
+ {id:'s4',stage:true,badge:'④',title:'DM 的說明',hint:'每組的 DM 長得不一樣，只用自己 DM 上有的項目。順序也自由。',
+  chips:['こちらが、私たちのDMです。タイトルは「（　　）」です。','ポイントは、（　　）、（　　）、（　　）です。','（こんな人）におすすめです。','集合は、（場所）です。','所要時間は、約（　　）です。','定員は、1回（　　）名までです。','最初は（場所名）に行きます。最後は（場所名）です。','（プラン名）は、（金額）です。','料金に、（もの）が含まれます。（もの）は含まれません。','おすすめは、（プラン名）です。','このDMには、おすすめの店と行き方が書いてあります。','ぜひ、（動詞）てみてください。','（時間）に行くのがおすすめです。']},
+ {id:'s5',stage:true,badge:'⑤',title:'結語',hint:'總結、邀請、道謝。台上不收問題，請來賓到攤位提問。',
+  full:['以上で、私たちの発表を終わります。\n「{標語}」の士林、いかがでしたか。\n皆さまもぜひ、一度行ってみてください！\nご質問は、ブースでお受けします。\nご清聴ありがとうございました！'],
+  fullNames:['整段結語範本'],
+  chips:['今日は、（場所名）と（場所名）を紹介しました。','「{標語}」の士林、いかがでしたか。','（場所名）は、（特色）で有名です。ぜひ、行ってください。','皆さまも、（場所名）で（動詞）てみてください。','皆さまもぜひ、一度行ってみてください！','以上で、私たちの発表を終わります。','ご質問は、ブースでお受けします。','ご清聴ありがとうございました！']},
+ {id:'s6',stage:false,badge:'攤位',title:'展示詞（12/9 攤位上用）',hint:'來賓到攤位時用的幾句話。不用全部寫，寫自己最想說的 3〜5 句。',
+  chips:['こんにちは！ようこそ、士林ブースへ。','士林について、日本語でご紹介しています。','こんにちは！（もの）を、ご覧になりますか？','私たちのテーマは「{標語}」です。士林をご紹介します。','（場所名）に行ったことがありますか。','おすすめは、（もの）です。','はい、（　　）があります。','いいえ、（　　）はありません。','（場所名）は、（駅）から（近いです／歩いて〇分です）。','ありがとうございました。']}
+];
+var OPROWS=[
+ ['0:00','① 開場','（發表者說完開場）','開好環景①，畫面停在最前面等待'],
+ ['0:30','② 景點介紹','','維持環景①的畫面'],
+ ['1:10','③ 環景①','それでは、実際に360度の画面で、歩いてみましょう！','操作環景①（拖曳、點選標記）'],
+ ['2:25','③ 環景②','続いて、もう一つの場所をご紹介します。','切換到環景②並操作'],
+ ['3:40','④ DM','','開啟 DM 的畫面'],
+ ['4:20','⑤ 結語','','停在最後的畫面，等發表者說完']
+];
+var OPCHIPS=['それでは、画面を切り替えてください。','右にドラッグしてください。','このマークをクリックしてください。','DMを開いてください。','はい、切り替えます。','はい、開きます。','少し待ってください。','もう一度お願いします。','ありがとうございます。','画面が見えますか。'];
+var KEY='shirin125_student_v1';
+var $=function(i){return document.getElementById(i)};
+var last=null, state={basic:{},sec:{},op:[],role:'both'};
+
+/* ====== 畫面組裝 ====== */
+var area=$('speakerArea');
+SECTIONS.forEach(function(S){
+ var d=document.createElement('div'); d.className='card'; d.id='card_'+S.id; d.dataset.sec=S.id;
+ var h='<h2><span>'+S.badge+'</span>'+S.title+'</h2><p class="hint">'+S.hint+'</p>';
+ if(S.full){h+='<div class="chips-title">整段範本（點一下放進原稿欄）：</div><div class="chips">'+S.full.map(function(t,i){return '<button type="button" class="chip full" data-t="'+enc(t)+'" data-target="'+S.id+'_t">'+S.fullNames[i]+'</button>'}).join('')+'</div>'}
+ h+='<div class="chips-title">單句文型（點一下放進最後點過的欄位）：</div><div class="chips">'+S.chips.map(function(t){return '<button type="button" class="chip" data-t="'+enc(t)+'" data-target="'+S.id+'_t">'+esc(t.replace(/\{組\}/g,'（番号）').replace(/\{標語\}/g,'（標語）'))+'</button>'}).join('')+'</div>';
+ h+='<label>原稿（日語）<textarea id="'+S.id+'_t" rows="5" placeholder="用上面的文型寫成自己的話"></textarea></label><div class="count" id="'+S.id+'_c"></div>';
+ h+='<label>讀音／發音筆記（不會唸的字寫上平假名）<textarea id="'+S.id+'_r" class="read" rows="2" placeholder="例：しりん　ようかん　ていえん"></textarea></label>';
+ d.innerHTML=h; area.appendChild(d);
+});
+var ob=$('opBody');
+OPROWS.forEach(function(r,i){
+ var tr=document.createElement('tr');
+ tr.innerHTML='<td class="t">'+r[0]+'</td><td>'+r[1]+'</td><td><input type="text" id="op'+i+'_c" value="'+esc(r[2])+'"></td><td><input type="text" id="op'+i+'_a" value="'+esc(r[3])+'"></td><td><input type="text" id="op'+i+'_s"></td>';
+ ob.appendChild(tr);
+});
+$('opChips').innerHTML=OPCHIPS.map(function(t){return '<button type="button" class="chip" data-t="'+enc(t)+'" data-target="">'+esc(t)+'</button>'}).join('');
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function enc(s){return esc(s).replace(/\n/g,'&#10;')}
+function toast(m){var t=$('toast');t.textContent=m;t.className='on';clearTimeout(toast._t);toast._t=setTimeout(function(){t.className=''},1800)}
+
+/* ====== 輸入欄追蹤與插入 ====== */
+document.addEventListener('focusin',function(e){var t=e.target;if(t.tagName==='TEXTAREA'||(t.tagName==='INPUT'&&t.type==='text')){if(!/^b_/.test(t.id))last=t;}});
+function fill(t){
+ return t.replace(/\{組\}/g,$('b_group').value.trim()||'（番号）').replace(/\{標語\}/g,$('b_catch').value.trim()||'（キャッチコピー）');
+}
+document.addEventListener('click',function(e){
+ var c=e.target.closest('.chip'); if(!c)return;
+ var text=fill(c.getAttribute('data-t')); var tgt=null;
+ var full=c.classList.contains('full');
+ var def=c.getAttribute('data-target')?$(c.getAttribute('data-target')):null;
+ if(full){tgt=def}
+ else if(last&&(!def||last.closest('.card')===def.closest('.card')||!last.closest('#speakerArea'))){tgt=last}
+ else tgt=def||last;
+ if(!tgt){toast('先點一個輸入欄，再點句子');return}
+ if(tgt.tagName==='INPUT'){text=text.replace(/\n/g,'')}
+ var v=tgt.value, s=tgt.selectionStart==null?v.length:tgt.selectionStart, en=tgt.selectionEnd==null?v.length:tgt.selectionEnd;
+ if(tgt.tagName==='TEXTAREA'){
+  if(full&&v.trim()&&!confirm('原稿欄裡已經有內容，要把整段範本加在後面嗎？'))return;
+  if(full){s=en=v.length}
+  var pre=v.slice(0,s), post=v.slice(en);
+  if(pre&&!/\n$/.test(pre))text='\n'+text;
+  if(post&&!/^\n/.test(post))text=text+'\n';
+  tgt.value=pre+text+post; var p=(pre+text).length; tgt.focus(); tgt.setSelectionRange(p,p);
+ }else{
+  tgt.value=v.slice(0,s)+text+v.slice(en); tgt.focus(); var q=s+text.length; tgt.setSelectionRange(q,q);
+ }
+ last=tgt; grow(tgt); update(); save();
+});
+function grow(t){if(t.tagName==='TEXTAREA'){t.style.height='auto';t.style.height=Math.max(t.scrollHeight+4,t.rows*28)+'px'}}
+
+/* ====== 計算 ====== */
+function textOf(id){return ($(id)||{}).value||''}
+function update(){
+ var n=0,blanks=0;
+ SECTIONS.forEach(function(S){
+  var v=textOf(S.id+'_t'); var len=v.replace(/\s/g,'').length;
+  $(S.id+'_c').textContent=len+' 字';
+  if(S.stage){n+=len;}
+  blanks+=(v.match(/（[^）\n]{0,14}）/g)||[]).length;
+ });
+ $('chars').textContent=n; $('mins').textContent=(n/200).toFixed(1);
+ $('blanks').textContent=blanks?('還有 '+blanks+' 個（　）空格沒填'):'';
+}
+/* ====== 儲存／讀取 ====== */
+function collect(){
+ var o={basic:{group:$('b_group').value,catch:$('b_catch').value,name:$('b_name').value},role:$('b_role').value,sec:{},op:[]};
+ SECTIONS.forEach(function(S){o.sec[S.id]={t:textOf(S.id+'_t'),r:textOf(S.id+'_r')}});
+ OPROWS.forEach(function(r,i){o.op.push({c:textOf('op'+i+'_c'),a:textOf('op'+i+'_a'),s:textOf('op'+i+'_s')})});
+ return o;
+}
+var saveT=null;
+function save(){clearTimeout(saveT);saveT=setTimeout(function(){try{localStorage.setItem(KEY,JSON.stringify(collect()))}catch(e){}},500)}
+function load(){
+ var o=null; try{o=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+ if(!o)return;
+ $('b_group').value=o.basic.group||'';$('b_catch').value=o.basic.catch||'';$('b_name').value=o.basic.name||'';$('b_role').value=o.role||'both';
+ SECTIONS.forEach(function(S){var v=o.sec&&o.sec[S.id]; if(v){$(S.id+'_t').value=v.t||'';$(S.id+'_r').value=v.r||''}});
+ (o.op||[]).forEach(function(v,i){if($('op'+i+'_c')){$('op'+i+'_c').value=v.c;$('op'+i+'_a').value=v.a;$('op'+i+'_s').value=v.s}});
+}
+function role(){var r=$('b_role').value;$('speakerArea').style.display=(r==='operator')?'none':'';$('opCard').style.display=(r==='speaker')?'none':''}
+document.addEventListener('input',function(e){if(e.target.tagName==='TEXTAREA')grow(e.target);update();save()});
+$('b_role').addEventListener('change',function(){role();save()});
+
+/* ====== 匯出 ====== */
+function buildText(){
+ var o=collect(),L=[],r=o.role;
+ L.push('12/5 口說演練　我的發表稿與操作筆記');
+ L.push('組：'+(o.basic.group||'')+'　名字：'+(o.basic.name||'')+'　標語：'+(o.basic.catch||''));
+ L.push('');
+ if(r!=='operator')SECTIONS.forEach(function(S){var v=o.sec[S.id];if(!v.t.trim()&&!v.r.trim())return;
+  L.push('■ '+S.badge+' '+S.title);L.push(v.t.trim());if(v.r.trim()){L.push('（讀音）'+v.r.trim())}L.push('')});
+ if(r!=='speaker'){L.push('■ 操作者的筆記');OPROWS.forEach(function(row,i){var v=o.op[i];L.push(row[0]+' '+row[1]+'｜暗號：'+v.c+'｜動作：'+v.a+(v.s?'｜我說：'+v.s:''))});L.push('')}
+ return L.join('\n');
+}
+function buildPrint(){
+ var o=collect(),r=o.role,h='<h1>12/5 口說演練　我的發表稿與操作筆記</h1><p>組：'+esc(o.basic.group)+'　名字：'+esc(o.basic.name)+'　標語：'+esc(o.basic.catch)+'</p>';
+ if(r!=='operator')SECTIONS.forEach(function(S){var v=o.sec[S.id];if(!v.t.trim()&&!v.r.trim())return;
+  h+='<h2>'+S.badge+' '+S.title+'</h2><p>'+esc(v.t.trim())+'</p>'+(v.r.trim()?'<p class="rd">（讀音）'+esc(v.r.trim())+'</p>':'')});
+ if(r!=='speaker'){h+='<h2>操作者的筆記</h2><table><tr><th>時間</th><th>段落</th><th>暗號</th><th>動作</th><th>我說</th></tr>'+OPROWS.map(function(row,i){var v=o.op[i];return '<tr><td>'+row[0]+'</td><td>'+row[1]+'</td><td>'+esc(v.c)+'</td><td>'+esc(v.a)+'</td><td>'+esc(v.s)+'</td></tr>'}).join('')+'</table>'}
+ $('printView').innerHTML=h;
+}
+$('bTxt').addEventListener('click',function(){
+ var o=collect(),name=('発表稿_'+(o.basic.group||'')+(o.basic.name?'_'+o.basic.name:'')).replace(/[\\\/:*?"<>|\s]/g,'');
+ var blob=new Blob(['﻿'+buildText()],{type:'text/plain;charset=utf-8'});
+ var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name+'.txt';document.body.appendChild(a);a.click();
+ setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);toast('已下載文字檔');
+});
+$('bPdf').addEventListener('click',function(){buildPrint();toast('在列印視窗選「另存為 PDF」');setTimeout(function(){window.print()},300)});
+$('bCopy').addEventListener('click',function(){
+ var t=buildText();
+ function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('已複製')}catch(e){toast('複製失敗，請用「下載文字檔」')}ta.remove()}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast('已複製')},fb)}else fb();
+});
+$('bClear').addEventListener('click',function(){
+ if(!confirm('要清除這頁全部的內容嗎？（無法復原）'))return;
+ try{localStorage.removeItem(KEY)}catch(e){} location.reload();
+});
+
+load(); role(); document.querySelectorAll('textarea').forEach(grow); update();
+})();
+</script>
+</body>
+</html>
