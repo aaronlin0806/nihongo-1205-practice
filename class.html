@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12/5 台上發表與攤位口說</title>
+<style>
+/* 黃色旅展風：和 12/9 海報同一個系統。黃底與細織紋、紅白遮陽棚、黑色粗邊貼紙卡片與硬陰影。 */
+:root{--bg:#FFCD2E;--fg:#141414;--line:#141414;--boxink:#141414;--card:#FFFDF6;--red:#E8452C;--pink:#FFD9E4;--mint:#D9F5EF;--ly:#FFF3C4;--teal:#1E8E7E;--muted:#3A3A3A;--grid:rgba(120,70,0,.10);--grid2:rgba(120,70,0,.08);
+--font:"Tsukushi A Round Gothic","Zen Maru Gothic","Hiragino Maru Gothic ProN","PingFang TC","Hiragino Sans","Noto Sans TC","Microsoft JhengHei",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2A2412;--fg:#FFE9A6;--line:#FFE9A6;--muted:#E0D3A0;--grid:rgba(255,230,150,.06);--grid2:rgba(255,230,150,.05);color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background-color:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.75;
+ padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+ background-image:repeating-linear-gradient(0deg,var(--grid) 0 1px,transparent 1px 6px),repeating-linear-gradient(90deg,var(--grid2) 0 1px,transparent 1px 7px)}
+.awning{display:block;width:calc(100% + 2 * max(16px,env(safe-area-inset-left,0px)));margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));height:clamp(44px,9vw,70px);filter:drop-shadow(0 4px 0 var(--line))}
+.wrap{max-width:860px;margin:0 auto;padding:22px 0 70px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(30px,7vw,46px);line-height:1.2;font-weight:900;color:var(--fg);margin-top:6px}
+.sub{color:var(--muted);margin-top:6px;font-weight:700}
+.badge{display:inline-block;background:var(--red);color:#fff;border:3px solid var(--line);box-shadow:3px 3px 0 var(--line);border-radius:20px;padding:0 14px;font-size:14px;font-weight:700;transform:rotate(-1.5deg)}
+.picker{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px;margin:18px 0 6px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:3px solid var(--line)}
+.picker b{font-size:15px;margin-right:4px}
+.picker button{font:inherit;font-size:15px;font-weight:700;border:3px solid var(--line);background:var(--card);color:#141414;border-radius:20px;padding:1px 16px;cursor:pointer;box-shadow:2px 2px 0 var(--line)}
+.picker button[aria-pressed="true"]{background:#141414;color:#FFCD2E}
+section{margin-top:38px}
+h2{display:inline-block;background:#141414;color:#FFCD2E;border-radius:30px;padding:2px 22px 4px;font-size:clamp(20px,4.8vw,26px);font-weight:900;margin-bottom:6px}
+h2 small{display:block;font-size:13px;color:#FFE9A6;font-weight:400;line-height:1.4}
+h3{font-size:19px;margin:20px 0 6px;font-weight:900}
+.card{background:var(--card);color:var(--boxink);border:3px solid var(--line);border-radius:14px;box-shadow:5px 5px 0 var(--line);padding:14px 18px;margin-top:14px}
+.card.o{background:var(--pink)}.card.g{background:var(--mint)}.card.t{background:var(--card)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:640px){.grid2,.grid3{grid-template-columns:1fr}}
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);color:var(--boxink);border:3px solid var(--line);border-radius:12px;overflow:hidden;margin-top:14px;box-shadow:5px 5px 0 var(--line)}
+th,td{text-align:left;padding:10px 12px;border-bottom:2px solid #14141433;vertical-align:top}
+thead th{background:#141414;color:#FFCD2E;font-weight:700}
+tbody tr:nth-child(even) td,tbody tr:nth-child(even) th{background:var(--ly)}
+tbody th{width:6.5em;white-space:nowrap}
+tr:last-child td,tr:last-child th{border-bottom:0}
+.tw{overflow-x:auto;padding:0 6px 8px 0}
+.tw table{min-width:480px}
+@media (max-width:560px){body{font-size:16px}.tw table{min-width:0}th,td{padding:8px 8px}tbody th{white-space:normal;width:auto}}
+.jp{font-size:19px}
+.tpl{font-size:19px;line-height:1.9}
+.zh{color:var(--muted);font-size:15px}
+.card .zh{color:#3A3A3A}
+.chip{display:inline-block;border:2px solid #141414;border-radius:14px;padding:0 10px;font-size:14px;color:#fff;font-weight:700}
+.c1{background:var(--teal)}.c2{background:var(--red)}
+body[data-level="1"] .lv:not([data-lv="1"]),body[data-level="2"] .lv:not([data-lv="2"]){display:none}
+.hole{color:var(--red);font-weight:700}
+ol.steps{padding-left:1.3em;margin:8px 0 0}
+ol.steps li{margin:6px 0}
+ul.jp li{margin:4px 0}
+#teacher{display:none;margin-top:44px;border-top:4px dashed var(--line);padding-top:10px}
+body.is-teacher #teacher{display:block}
+footer{margin-top:40px;font-size:14px;color:var(--muted)}
+ruby rt{font-size:.55em;font-weight:400}
+ul.sample{list-style:none;margin:6px 0 0;padding:0}
+ul.sample li{margin:10px 0;font-size:19px;line-height:2.1}
+</style>
+
+</head>
+<body data-level="all"><p style="margin:0;padding:8px 14px;background:#141414;color:#fff;font-size:14px;text-align:center">要寫發表稿？→ <a href="./" style="color:#FFCD2E;font-weight:700">開啟學生填寫練習</a></p><svg class="awning" viewBox="0 0 240 44" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M0 0H30V26a15 15 0 0 1-30 0Z" fill="#E8452C" stroke="#141414" stroke-width="1.2"/><path d="M30 0H60V26a15 15 0 0 1-30 0Z" fill="#FFFDF6" stroke="#141414" stroke-width="1.2"/><path d="M60 0H90V26a15 15 0 0 1-30 0Z" fill="#E8452C" stroke="#141414" stroke-width="1.2"/><path d="M90 0H120V26a15 15 0 0 1-30 0Z" fill="#FFFDF6" stroke="#141414" stroke-width="1.2"/><path d="M120 0H150V26a15 15 0 0 1-30 0Z" fill="#E8452C" stroke="#141414" stroke-width="1.2"/><path d="M150 0H180V26a15 15 0 0 1-30 0Z" fill="#FFFDF6" stroke="#141414" stroke-width="1.2"/><path d="M180 0H210V26a15 15 0 0 1-30 0Z" fill="#E8452C" stroke="#141414" stroke-width="1.2"/><path d="M210 0H240V26a15 15 0 0 1-30 0Z" fill="#FFFDF6" stroke="#141414" stroke-width="1.2"/></svg>
+<div class="wrap">
+<header>
+<span class="badge">12/5（六）口說演練</span>
+<h1>台上發表與攤位口說</h1>
+<p class="sub">日語導覽人員培訓課程　115學年度｜為 12/9 成果發表會做準備</p>
+</header>
+
+<section id="flow">
+<h2>今天的目標</h2>
+<div class="card t">
+<ol class="steps"><li>了解 12/9 台上發表（5–7 分鐘）的流程與自己的角色</li><li>寫好符合自己角色的講稿或操作筆記</li><li>出聲練習，兩人能完整走一遍</li></ol></div>
+</section>
+
+<section id="d9">
+<h2>12/9 當天流程<small>地點：東吳大學外雙溪校區 R0210</small></h2>
+<div class="grid2">
+<div class="card t"><p><b>12:00–14:40</b></p><p class="jp">攤位展示 ＋ 小組成果發表</p>
+<p class="zh">5 組，每組約 5–7 分鐘；每組 3 台電腦（360° 環景 × 2、DM × 1）；1–2 人站在講台前用日語發表、1 人在電腦前操作</p></div>
+<div class="card o"><p><b>14:40–15:00</b></p><p class="jp">結業式</p>
+<p class="zh">致詞、頒發結業證明</p></div>
+</div>
+<div class="card o"><p><b>12:00 開展！預計 11:30 前後可入場設置</b></p>
+<p class="zh">請注意：12:00 開展，所以要提前進場設置。預計 11:30 前後教室會先開門，可以提前進去。</p>
+<p class="jp">□ 3 台電腦開機（環景×2、DM×1）<br>□ 開好環景①、環景②和 DM<br>□ 確認畫面、音量、網路<br>□ 準備好稿子和手卡<br>□ 確認講台位置和大螢幕的畫面</p></div>
+</section>
+
+<section id="roles">
+<h2>發表者與操作者<small>每組 2 人分工：1 人發表、1 人操作電腦（3 人的組：2 人發表、1 人操作）</small></h2>
+<div class="grid3">
+<div class="card t"><p><b>發表者（1 人）</b></p><p>站在講台前，看著大螢幕用日語說明；可以看稿</p></div>
+<div class="card g"><p><b>操作者（1 人）</b></p><p>坐在電腦前操作，切換環景①、環景②、DM；畫面會顯示在大螢幕上</p></div>
+<div class="card o"><p><b>全員</b></p><p>攤位展示時，大家一起向來賓說明</p></div>
+</div>
+<div class="card" lang="ja"><p><b>受け渡しの言葉（發表者→操作者）</b></p>
+<p class="tpl">「では、次の画面に進みます。〇〇さん、お願いします。」<br>「はい、こちらです。」（操作者の返事）<br>「ありがとうございます！」<br>對觀眾說：「前のスクリーンをご覧ください。」</p></div>
+</section>
+
+<section id="stage">
+<h2>台上發表 5–7 分鐘的結構<small>發表者說話、操作者動電腦；標準 5 分鐘，兩人發表的組最多 7 分鐘</small></h2>
+<div class="tw"><table>
+<thead><tr><th>時間</th><th>段落</th><th>發表者（在講台前說話）</th><th>操作者（在電腦前操作）</th></tr></thead>
+<tbody>
+<tr><th>0:00–0:30</th><td>① 開場</td><td>打招呼、組別、標語、士林介紹</td><td>開好環景①，等待</td></tr>
+<tr><th>0:30–1:10</th><td>② 景點介紹</td><td>說明是怎樣的地方</td><td>維持環景①畫面</td></tr>
+<tr><th>1:10–2:25</th><td>③ 環景①</td><td>配合操作說明</td><td>操作環景①</td></tr>
+<tr><th>2:25–3:40</th><td>③ 環景②</td><td>切換後說明</td><td>切換到環景②並操作</td></tr>
+<tr><th>3:40–4:20</th><td>④ DM</td><td>介紹推薦與交通資訊</td><td>開啟 DM</td></tr>
+<tr><th>4:20–5:00</th><td>⑤ 結語</td><td>總結、邀請、致謝</td><td>停在最後的畫面</td></tr>
+</tbody></table></div>
+<p class="zh">③ 環景的時間包含操作畫面的時間，發表者不需要一直說話。</p>
+<h3>兩人發表的組（約 7 分鐘）</h3>
+<div class="tw"><table>
+<thead><tr><th>時間</th><th>段落</th><th>發表者</th><th>操作者（在電腦前操作）</th></tr></thead>
+<tbody>
+<tr><th>0:00–0:40</th><td>① 開場</td><td>發表者 A</td><td>開好環景①，等待</td></tr>
+<tr><th>0:40–1:40</th><td>② 景點介紹</td><td>發表者 A</td><td>維持環景①畫面</td></tr>
+<tr><th>1:40–3:25</th><td>③ 環景①</td><td>發表者 B</td><td>操作環景①</td></tr>
+<tr><th>3:25–5:10</th><td>③ 環景②</td><td>發表者 A</td><td>切換到環景②並操作</td></tr>
+<tr><th>5:10–6:10</th><td>④ DM</td><td>發表者 B</td><td>開啟 DM</td></tr>
+<tr><th>6:10–7:00</th><td>⑤ 結語</td><td>A 與 B（一起）</td><td>停在最後的畫面</td></tr>
+</tbody></table></div>
+<p class="zh">交接時使用傳話用語，例：「それでは、Bさん、お願いします！」</p>
+
+</section>
+
+<section id="open">
+<h2>① 開場定型文<small>先看懂 4 個部分，再從 3 種說法裡挑 1 種</small></h2>
+<h3>開場由 4 個部分組成</h3>
+<div class="grid2">
+<div class="card t"><p><b>① 打招呼</b></p><p class="tpl" lang="ja">皆さま、こんにちは！</p></div>
+<div class="card o"><p><b>② 組別</b></p><p class="tpl" lang="ja">第1グループです。</p></div>
+<div class="card g"><p><b>③ 主題（標語）</b></p><p class="tpl" lang="ja">テーマは「食べて、歩いて、士林！」です。</p></div>
+<div class="card t"><p><b>④ 介紹士林</b></p><p class="tpl" lang="ja">今日は、士林をご紹介します。</p></div>
+</div>
+<div class="card"><p><b>接起來就是完整的開場</b></p><p class="tpl" lang="ja">皆さま、こんにちは！第1グループです。テーマは「食べて、歩いて、士林！」です。今日は、士林をご紹介します。</p></div>
+<h3>3 種說法擇一</h3>
+<div class="grid3">
+<div class="card t"><p><b>1．打招呼型</b></p><p class="zh">簡單、有禮貌</p><ul class="tpl" lang="ja" style="margin:6px 0 0;padding-left:1.1em"><li>皆さま、こんにちは！</li><li>第<span class="hole">（番号）</span>グループです。</li><li>テーマは「<span class="hole">（キャッチコピー）</span>」です。</li><li>今日は、士林をご紹介します。</li><li>よろしくお願いします！</li></ul></div><div class="card o"><p><b>2．提問型</b></p><p class="zh">先問聽眾，讓他們想像</p><ul class="tpl" lang="ja" style="margin:6px 0 0;padding-left:1.1em"><li>皆さま、こんにちは！</li><li>テーマは「<span class="hole">（キャッチコピー）</span>」です。</li><li>このタイトルから、どんなイメージが浮かびますか？</li><li>今日は、士林をご紹介します。</li></ul></div><div class="card g"><p><b>3．情境型</b></p><p class="zh">從「帶日本朋友遊台灣」開始</p><ul class="tpl" lang="ja" style="margin:6px 0 0;padding-left:1.1em"><li>皆さま、こんにちは！</li><li>日本から友達が来たら、どこに連れて行きたいですか？</li><li>私のおすすめは、士林です！</li><li>テーマは「<span class="hole">（キャッチコピー）</span>」です。</li></ul></div>
+</div>
+<div class="card"><p><b>可以改成自己的說法！</b></p><p class="zh">三種混著用、縮短、改成自己喜歡的講法都可以。</p></div>
+<h3>想一句標語（キャッチコピー）</h3>
+<div class="tw"><table><thead><tr><th>主題</th><th>日語範例</th></tr></thead><tbody>
+<tr><th>時光倒流</th><td lang="ja">「時をさかのぼる、士林さんぽ」</td></tr>
+<tr><th>文青選物</th><td lang="ja">「見つけた！私のお気に入り」</td></tr>
+<tr><th>在地美食</th><td lang="ja">「食べて、歩いて、士林！」</td></tr>
+<tr><th>藝術與日常</th><td lang="ja">「日常の中のアート、士林で見つけた」</td></tr>
+</tbody></table></div>
+<p class="zh">訣竅：① 要短　② 放進能讓人想像士林的詞　③ 用提問的形式也可以。這只是範例，請想出自己組的原創標語。</p>
+</section>
+
+<section id="mid">
+<h2>② ③ ④　中間的部分<small>景點介紹、環景導覽、DM</small></h2>
+<h3>② 景點介紹</h3>
+<p class="card t" lang="ja">それでは、まず<span class="hole">（場所名）</span>がどんな場所なのか、見てみましょう！</p>
+<div class="tw"><table><tbody><tr><td lang="ja">士林官邸は、昔、蔣介石総統が住んでいた家です。今は公園になっています。</td></tr></tbody></table></div>
+<h3>③ 環景導覽</h3>
+<p class="card t" lang="ja">それでは、実際に360度の画面で、<span class="hole">（場所名）</span>を歩いてみましょう！</p>
+<div class="tw"><table><tbody><tr><td lang="ja">では、前のスクリーンをご覧ください。ここは庭です。右にドラッグすると、洋館が見えます。</td></tr></tbody></table></div>
+<p class="zh">操作用語：ドラッグ＝拖曳、クリック＝點擊、マーク＝圖示。發表者說，操作者實際動畫面。</p>
+<h3>切換畫面（環景①→②）</h3>
+<div class="tw"><table><tbody><tr><td lang="ja">次は、前のスクリーンをご覧ください。</td></tr></tbody></table></div>
+<h3>④ 介紹 DM</h3>
+<div class="tw"><table><tbody><tr><td lang="ja">こちらのDMには、おすすめの店と行き方が書いてあります。</td></tr></tbody></table></div>
+<p class="zh">DM 的內容各組不同，說法請依自己組的 DM 調整。範例的景點是士林官邸，請換成自己的景點，並自己查證資料。</p>
+</section>
+
+<section id="close">
+<h2>⑤ 結語定型文<small>提問留到攤位再回答</small></h2>
+<div class="card t"><ul class="tpl" lang="ja" style="margin:0;padding-left:1.1em"><li>以上で、私たちの発表を終わります。</li><li>「<span class="hole">（キャッチコピー）</span>」の士林、いかがでしたか。</li><li>皆さまもぜひ、一度行ってみてください！</li><li>ご質問は、ブースでお受けします。</li><li>ご清聴ありがとうございました！</li></ul></div>
+<div class="card o"><p class="zh">台上不開放提問，問題留到攤位上再回答。</p></div>
+</section>
+
+<section id="manner">
+<h2>上台禮儀<small>看圖記憶</small></h2>
+<div class="grid3"><div class="card t" style="text-align:center"><div style="font-size:44px;line-height:1.3">🧍</div><p><b>站在講台前<br>面向觀眾</b></p><p class="zh" lang="ja">講台の前に立つ／聴衆の方を向く</p></div><div class="card o" style="text-align:center"><div style="font-size:44px;line-height:1.3">🖥️</div><p><b>看著大螢幕說明<br>但不要一直盯著</b></p><p class="zh" lang="ja">スクリーンを見ながら話す。でも、ずっとは見ない</p></div><div class="card g" style="text-align:center"><div style="font-size:44px;line-height:1.3">🔊</div><p><b>聲音比平常大</b></p><p class="zh" lang="ja">声は普段より大きく</p></div><div class="card t" style="text-align:center"><div style="font-size:44px;line-height:1.3">⏸️</div><p><b>每一段之間<br>停一秒</b></p><p class="zh" lang="ja">一段ごとに一秒、間をとる</p></div><div class="card o" style="text-align:center"><div style="font-size:44px;line-height:1.3">🤝</div><p><b>先約好和<br>操作者的暗號</b></p><p class="zh" lang="ja">操作者との合図を決めておく</p></div><div class="card g" style="text-align:center"><div style="font-size:44px;line-height:1.3">📄</div><p><b>可以看稿<br>但要不時抬起頭</b></p><p class="zh" lang="ja">原稿を見てもOK。ときどき顔を上げる</p></div></div>
+</section>
+
+<section id="booth">
+<h2>攤位展示詞（定型文）<small>全員使用，可直接念；12/9 的 12:00–14:40 使用</small></h2>
+<div class="tw"><table><thead><tr><th>場合</th><th>說法</th></tr></thead><tbody lang="ja">
+<tr><th>招呼</th><td>こんにちは！ようこそ、士林ブースへ。<br>士林について、日本語でご紹介しています。</td></tr>
+<tr><th>一句話介紹</th><td>私たちのテーマは「<span class="hole">（キャッチコピー）</span>」です。士林をご紹介します。</td></tr>
+<tr><th>邀請</th><td>よかったら、この画面を見てください。360度、自由に動かせます。<br>ぜひ、触ってみてください！</td></tr>
+<tr><th>引導提問</th><td>何か気になることはありますか。</td></tr>
+<tr><th>致謝</th><td>ありがとうございました！また遊びに来てくださいね。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="booth-frames">
+<h2>攤位填空文型<small>向來賓說明時使用；對象可能是老師，所以用禮貌的です・ます</small></h2>
+<h3>① 招呼與介紹</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（士林官邸、士林夜市）</th></tr></thead><tbody><tr><td lang="ja"><b>こんにちは！<span class="hole">（もの）</span>を、ご覧になりますか？</b></td><td lang="ja">こんにちは！私たちのDMを、ご覧になりますか？</td></tr><tr><td lang="ja"><b>私たちのテーマは「<span class="hole">（キャッチコピー）</span>」です。</b></td><td lang="ja">私たちのテーマは「食べて、歩いて、士林！」です。</td></tr><tr><td lang="ja"><b>よかったら、<span class="hole">（もの）</span>を見てください。</b></td><td lang="ja">よかったら、この画面を見てください。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>に行ったことがありますか。</b></td><td lang="ja">士林夜市に行ったことがありますか。</td></tr></tbody></table></div>
+<div class="card g"><p><b>字詞參考箱</b></p><p lang="ja">もの：この<ruby>画面<rt>がめん</rt></ruby>／この<ruby>DM<rt>ディーエム</rt></ruby>／このマーク／このパネル<br>ひとこと：ぜひ、<ruby>触<rt>さわ</rt></ruby>ってみてください／ゆっくり<ruby>見<rt>み</rt></ruby>てください</p></div>
+<h3>② 回答與推薦</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（士林官邸、士林夜市）</th></tr></thead><tbody><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、<span class="hole">（駅）</span>から<span class="hole">（近いです／歩いて〇分です）</span>。</b></td><td lang="ja">士林夜市は、剣潭駅から近いです。</td></tr><tr><td lang="ja"><b>おすすめは<span class="hole">（もの）</span>です。</b></td><td lang="ja">おすすめは、フライドチキンです。</td></tr><tr><td lang="ja"><b>はい、<span class="hole">（　　）</span>があります。／いいえ、<span class="hole">（　　）</span>はありません。</b></td><td lang="ja">はい、庭にバラがあります。</td></tr></tbody></table></div>
+<div class="card t"><p><b>遇到困難時（可以直接使用）</b></p><ul class="tpl" lang="ja" style="margin:6px 0 0;padding-left:1.1em"><li>もう一度お願いします。</li><li>ゆっくりお願いします。</li><li>すみません、わかりません。</li><li>あとで調べて、お答えします。</li></ul></div>
+</section>
+
+<section id="patterns">
+<h2>填空文型<small>不規定寫幾句；把空格填上自己景點的內容，就能完成句子</small></h2>
+<p class="zh"><b>台上發表用（攤位上也能用）</b></p>
+<h3>② 景點介紹</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（士林官邸、士林夜市）</th></tr></thead><tbody><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、<span class="hole">（場所）</span>にあります。</b></td><td lang="ja">士林官邸は、士林駅の近くにあります。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、<span class="hole">（特色）</span>で有名です。</b></td><td lang="ja">士林夜市は、食べ物で有名です。</td></tr><tr><td lang="ja"><b>ここには、<span class="hole">（もの）</span>がたくさんあります。</b></td><td lang="ja">ここには、バラがたくさんあります。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、昔、<span class="hole">（　　）</span>でした。今は<span class="hole">（　　）</span>です。</b></td><td lang="ja">士林官邸は、昔、総統の家でした。今は公園です。</td></tr></tbody></table></div>
+<div class="card g"><p><b>字詞參考箱</b></p><p lang="ja"><ruby>場所<rt>ばしょ</rt></ruby>：〜<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>く／〜の<ruby>中<rt>なか</rt></ruby>／〜の<ruby>前<rt>まえ</rt></ruby>／〜の<ruby>隣<rt>となり</rt></ruby><br><ruby>特色<rt>とくしょく</rt></ruby>：<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>／<ruby>景色<rt>けしき</rt></ruby>／お<ruby>土産<rt>みやげ</rt></ruby>／<ruby>建物<rt>たてもの</rt></ruby>／<ruby>花<rt>はな</rt></ruby><br>もの：お<ruby>店<rt>みせ</rt></ruby>／<ruby>屋台<rt>やたい</rt></ruby>／<ruby>庭<rt>にわ</rt></ruby>／<ruby>洋館<rt>ようかん</rt></ruby>／<ruby>池<rt>いけ</rt></ruby>／<ruby>山<rt>やま</rt></ruby></p></div>
+<h3>③ 環景導覽</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（士林官邸、士林夜市）</th></tr></thead><tbody><tr><td lang="ja"><b>前のスクリーンをご覧ください。ここは<span class="hole">（場所）</span>です。</b></td><td lang="ja">前のスクリーンをご覧ください。ここは庭です。</td></tr><tr><td lang="ja"><b><span class="hole">（方向）</span>にドラッグすると、<span class="hole">（もの）</span>が見えます。</b></td><td lang="ja">右にドラッグすると、洋館が見えます。</td></tr><tr><td lang="ja"><b>このマークをクリックすると、<span class="hole">（説明）</span>が出ます。</b></td><td lang="ja">このマークをクリックすると、説明が出ます。</td></tr><tr><td lang="ja"><b><span class="hole">（もの）</span>が<span class="hole">（形容詞）</span>です。</b></td><td lang="ja">庭がきれいです。</td></tr></tbody></table></div>
+<div class="card g"><p><b>字詞參考箱</b></p><p lang="ja"><ruby>方向<rt>ほうこう</rt></ruby>：<ruby>右<rt>みぎ</rt></ruby>／<ruby>左<rt>ひだり</rt></ruby>／<ruby>上<rt>うえ</rt></ruby>／<ruby>下<rt>した</rt></ruby><br>もの：<ruby>庭<rt>にわ</rt></ruby>／<ruby>洋館<rt>ようかん</rt></ruby>／お<ruby>店<rt>みせ</rt></ruby>／<ruby>屋台<rt>やたい</rt></ruby>／<ruby>花<rt>はな</rt></ruby>／<ruby>山<rt>やま</rt></ruby>／<ruby>池<rt>いけ</rt></ruby><br>ペア：<ruby>庭<rt>にわ</rt></ruby>がきれいです／お<ruby>店<rt>みせ</rt></ruby>がにぎやかです／<ruby>料理<rt>りょうり</rt></ruby>がおいしいです／ここは<ruby>静<rt>しず</rt></ruby>かです</p></div>
+<h3>④ 推薦與 DM</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（士林官邸、士林夜市）</th></tr></thead><tbody><tr><td lang="ja"><b>おすすめは<span class="hole">（もの）</span>です。</b></td><td lang="ja">おすすめは、フライドチキンです。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、<span class="hole">（駅）</span>から<span class="hole">（近いです／歩いて〇分です）</span>。</b></td><td lang="ja">剣潭駅から近いです。</td></tr><tr><td lang="ja"><b>ぜひ、<span class="hole">（動詞）</span>てみてください。</b></td><td lang="ja">ぜひ、食べてみてください。</td></tr><tr><td lang="ja"><b>こちらのDMには、<span class="hole">（内容）</span>が書いてあります。</b></td><td lang="ja">こちらのDMには、おすすめの店が書いてあります。</td></tr></tbody></table></div>
+<div class="card g"><p><b>字詞參考箱</b></p><p lang="ja">おすすめのもの：<ruby>料理<rt>りょうり</rt></ruby>／お<ruby>店<rt>みせ</rt></ruby>／<ruby>景色<rt>けしき</rt></ruby>／お<ruby>土産<rt>みやげ</rt></ruby><br><ruby>動詞<rt>どうし</rt></ruby>＋てみてください：<ruby>食<rt>た</rt></ruby>べてみてください／<ruby>行<rt>い</rt></ruby>ってみてください／<ruby>触<rt>さわ</rt></ruby>ってみてください<br><ruby>内容<rt>ないよう</rt></ruby>：おすすめの<ruby>店<rt>みせ</rt></ruby>／<ruby>行<rt>い</rt></ruby>き<ruby>方<rt>かた</rt></ruby>／<ruby>見<rt>み</rt></ruby>どころ</p></div>
+<p class="zh">範例以士林官邸、士林夜市為例，請換成自己的景點，資料自己查證。DM 的內容各組不同，請依自己組的 DM 調整。</p>
+<h2 style="margin-top:34px">更多文型<small>② ③ ④ ⑤ 的追加文型；不規定使用幾個，從中挑選套用</small></h2>
+<h3>更多文型：② 景點介紹</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、<span class="hole">（地名）</span>にあります。</b></td><td lang="ja"><ruby>士林夜市<rt>しりんよいち</rt></ruby>は、<ruby>台北<rt>たいぺい</rt></ruby>の<ruby>士林<rt>しりん</rt></ruby>にあります。</td></tr><tr><td lang="ja"><b>ここは、<span class="hole">（もの）</span>で有名な<span class="hole">（場所）</span>です。</b></td><td lang="ja">ここは、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>夜市<rt>よいち</rt></ruby>です。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>には、<span class="hole">（もの）</span>や<span class="hole">（もの）</span>があります。</b></td><td lang="ja"><ruby>士林夜市<rt>しりんよいち</rt></ruby>には、<ruby>屋台<rt>やたい</rt></ruby>やゲームの<ruby>店<rt>みせ</rt></ruby>があります。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、<span class="hole">（人）</span>に人気があります。</b></td><td lang="ja"><ruby>士林夜市<rt>しりんよいち</rt></ruby>は、<ruby>観光客<rt>かんこうきゃく</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>があります。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>には、毎日たくさんの人が来ます。</b></td><td lang="ja"><ruby>士林夜市<rt>しりんよいち</rt></ruby>には、<ruby>毎日<rt>まいにち</rt></ruby>たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>き</rt></ruby>ます。</td></tr></tbody></table></div>
+<h3>更多文型：③ 環景導覽</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b><span class="hole">（方向）</span>にドラッグしてください。<span class="hole">（もの）</span>が見えます。</b></td><td lang="ja"><ruby>右<rt>みぎ</rt></ruby>にドラッグしてください。<ruby>洋館<rt>ようかん</rt></ruby>が<ruby>見<rt>み</rt></ruby>えます。</td></tr><tr><td lang="ja"><b>このマークをクリックしてください。<span class="hole">（説明）</span>が出ます。</b></td><td lang="ja">このマークをクリックしてください。<ruby>説明<rt>せつめい</rt></ruby>が<ruby>出<rt>で</rt></ruby>ます。</td></tr><tr><td lang="ja"><b>まず、<span class="hole">（もの）</span>を見てください。次に、<span class="hole">（もの）</span>を見てください。</b></td><td lang="ja">まず、<ruby>庭<rt>にわ</rt></ruby>を<ruby>見<rt>み</rt></ruby>てください。<ruby>次<rt>つぎ</rt></ruby>に、<ruby>洋館<rt>ようかん</rt></ruby>を<ruby>見<rt>み</rt></ruby>てください。</td></tr><tr><td lang="ja"><b>ここは、<span class="hole">（もの）</span>がたくさんあって、<span class="hole">（形容詞）</span>です。</b></td><td lang="ja">ここは、お<ruby>店<rt>みせ</rt></ruby>がたくさんあって、にぎやかです。</td></tr><tr><td lang="ja"><b><span class="hole">（方向）</span>に<span class="hole">（もの）</span>があります。</b></td><td lang="ja"><ruby>左<rt>ひだり</rt></ruby>に<ruby>屋台<rt>やたい</rt></ruby>があります。</td></tr></tbody></table></div>
+<h3>更多文型：④ 推薦與 DM</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b><span class="hole">（もの）</span>がおいしいです。ぜひ、食べてください。</b></td><td lang="ja">フライドチキンがおいしいです。ぜひ、<ruby>食<rt>た</rt></ruby>べてください。</td></tr><tr><td lang="ja"><b><span class="hole">（駅）</span>から歩いてすぐです。</b></td><td lang="ja"><ruby>剣潭駅<rt>けんたんえき</rt></ruby>から<ruby>歩<rt>ある</rt></ruby>いてすぐです。</td></tr><tr><td lang="ja"><b><span class="hole">（時間）</span>に行くのがおすすめです。</b></td><td lang="ja"><ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>行<rt>い</rt></ruby>くのがおすすめです。</td></tr><tr><td lang="ja"><b><span class="hole">（時間）</span>は混んでいるので、<span class="hole">（　　）</span>ください。</b></td><td lang="ja"><ruby>夜<rt>よる</rt></ruby>は<ruby>混<rt>こ</rt></ruby>んでいるので、<ruby>早<rt>はや</rt></ruby>めに<ruby>行<rt>い</rt></ruby>ってください。</td></tr><tr><td lang="ja"><b>このDMに、<span class="hole">（内容）</span>があります。</b></td><td lang="ja">この<ruby>DM<rt>ディーエム</rt></ruby>に、おすすめの<ruby>店<rt>みせ</rt></ruby>と<ruby>行<rt>い</rt></ruby>き<ruby>方<rt>かた</rt></ruby>があります。</td></tr></tbody></table></div>
+<h3>更多文型：④ DM 說明 ①：標題、賣點、集合（每組的 DM 長得不一樣，只用自己 DM 上有的項目）</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b>こちらが、私たちのDMです。タイトルは「<span class="hole">（　　）</span>」です。</b></td><td lang="ja">こちらが、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>DM<rt>ディーエム</rt></ruby>です。タイトルは「ノスタルジック<ruby>士林<rt>しりん</rt></ruby>」です。</td></tr><tr><td lang="ja"><b>ポイントは、<span class="hole">（　　）</span>、<span class="hole">（　　）</span>、<span class="hole">（　　）</span>です。</b></td><td lang="ja">ポイントは、<ruby>地元<rt>じもと</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>も<ruby>知<rt>し</rt></ruby>らない<ruby>穴場<rt>あなば</rt></ruby>、<ruby>台湾<rt>たいわん</rt></ruby>での<ruby>昭和感<rt>しょうわかん</rt></ruby>、<ruby>古書店<rt>こしょてん</rt></ruby>の<ruby>雰囲気<rt>ふんいき</rt></ruby>です。</td></tr><tr><td lang="ja"><b><span class="hole">（こんな人）</span>におすすめです。</b></td><td lang="ja"><ruby>初<rt>はじ</rt></ruby>めての<ruby>台湾<rt>たいわん</rt></ruby>で、<ruby>夜市<rt>よいち</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>不安<rt>ふあん</rt></ruby>な<ruby>方<rt>かた</rt></ruby>におすすめです。</td></tr><tr><td lang="ja"><b>集合は、<span class="hole">（場所）</span>です。</b></td><td lang="ja"><ruby>集合<rt>しゅうごう</rt></ruby>は、<ruby>MRT<rt>エムアールティー</rt></ruby><ruby>士林駅<rt>しりんえき</rt></ruby>です。</td></tr><tr><td lang="ja"><b>所要時間は、約<span class="hole">（　　）</span>です。</b></td><td lang="ja"><ruby>所要時間<rt>しょようじかん</rt></ruby>は、<ruby>約<rt>やく</rt></ruby><ruby>五時間<rt>ごじかん</rt></ruby>です。</td></tr></tbody></table></div>
+<h3>更多文型：④ DM 說明 ②：人數、料金、方案（有的才用）</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b>定員は、1回<span class="hole">（　　）</span>名までです。</b></td><td lang="ja"><ruby>定員<rt>ていいん</rt></ruby>は、<ruby>一回<rt>いっかい</rt></ruby><ruby>二名<rt>にめい</rt></ruby>までです。</td></tr><tr><td lang="ja"><b>最初は<span class="hole">（場所名）</span>に行きます。最後は<span class="hole">（場所名）</span>です。</b></td><td lang="ja"><ruby>最初<rt>さいしょ</rt></ruby>は<ruby>士林官邸<rt>しりんかんてい</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。<ruby>最後<rt>さいご</rt></ruby>は<ruby>士林夜市<rt>しりんよいち</rt></ruby>です。</td></tr><tr><td lang="ja"><b><span class="hole">（プラン名）</span>は、<span class="hole">（金額）</span>です。</b></td><td lang="ja"><ruby>竹<rt>たけ</rt></ruby>プランは、<ruby>約<rt>やく</rt></ruby><ruby>九千円<rt>きゅうせんえん</rt></ruby>です。</td></tr><tr><td lang="ja"><b>料金に、<span class="hole">（もの）</span>が含まれます。<span class="hole">（もの）</span>は含まれません。</b></td><td lang="ja"><ruby>料金<rt>りょうきん</rt></ruby>に、ドリンクとデザートが<ruby>含<rt>ふく</rt></ruby>まれます。<ruby>交通費<rt>こうつうひ</rt></ruby>は<ruby>含<rt>ふく</rt></ruby>まれません。</td></tr><tr><td lang="ja"><b>おすすめは、<span class="hole">（プラン名）</span>です。</b></td><td lang="ja">おすすめは、<ruby>竹<rt>たけ</rt></ruby>プランです。</td></tr></tbody></table></div>
+<p class="zh">用語：定員＝人數上限／所要時間＝需要多久／含まれます＝包含在內。每組的 DM 版面不同，只挑自己 DM 上有的項目來說明，不必全部使用。</p>
+<h3>更多文型：⑤ 結語</h3>
+<div class="tw"><table><thead><tr><th>填空文型（把空格填起來）</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b>今日は、<span class="hole">（場所名）</span>と<span class="hole">（場所名）</span>を紹介しました。</b></td><td lang="ja"><ruby>今日<rt>きょう</rt></ruby>は、<ruby>士林夜市<rt>しりんよいち</rt></ruby>と<ruby>士林官邸<rt>しりんかんてい</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>しました。</td></tr><tr><td lang="ja"><b><span class="hole">（キャッチコピー）</span>の士林、いかがでしたか。</b></td><td lang="ja">「<ruby>食<rt>た</rt></ruby>べて、<ruby>歩<rt>ある</rt></ruby>いて、<ruby>士林<rt>しりん</rt></ruby>！」の<ruby>士林<rt>しりん</rt></ruby>、いかがでしたか。</td></tr><tr><td lang="ja"><b><span class="hole">（場所名）</span>は、<span class="hole">（特色）</span>で有名です。ぜひ、行ってください。</b></td><td lang="ja"><ruby>士林夜市<rt>しりんよいち</rt></ruby>は、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>です。ぜひ、<ruby>行<rt>い</rt></ruby>ってください。</td></tr><tr><td lang="ja"><b>皆さまも、<span class="hole">（場所名）</span>で<span class="hole">（動詞）</span>てみてください。</b></td><td lang="ja"><ruby>皆<rt>みな</rt></ruby>さまも、<ruby>士林夜市<rt>しりんよいち</rt></ruby>で<ruby>食<rt>た</rt></ruby>べてみてください。</td></tr></tbody></table></div>
+<div class="card t"><p><b>⑤ 可以直接使用的結語</b></p><ul class="tpl" lang="ja" style="margin:6px 0 0;padding-left:1.1em"><li><ruby>以上<rt>いじょう</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>発表<rt>はっぴょう</rt></ruby>を<ruby>終<rt>お</rt></ruby>わります。</li><li>ご<ruby>質問<rt>しつもん</rt></ruby>は、ブースでお<ruby>受<rt>う</rt></ruby>けします。</li><li>ご<ruby>清聴<rt>せいちょう</rt></ruby>ありがとうございました！</li></ul></div>
+<h3>進階文型（有餘力時，不是必須）</h3>
+<div class="tw"><table><thead><tr><th>文型</th><th>範例</th></tr></thead><tbody><tr><td lang="ja"><b>〜ことができます。</b></td><td lang="ja">庭園や洋館を見学することができます。</td></tr><tr><td lang="ja"><b>〜として有名です。</b></td><td lang="ja">台北を代表する夜市として有名です。</td></tr><tr><td lang="ja"><b>〜だけでなく、〜も。</b></td><td lang="ja">食べ物だけでなく、遊べる店もあります。</td></tr><tr><td lang="ja"><b>〜ならではの〜。</b></td><td lang="ja">士林ならではの雰囲気を味わえます。</td></tr><tr><td lang="ja"><b>〜はもちろん、〜も。</b></td><td lang="ja">食べ物はもちろん、雑貨の店も楽しめます。</td></tr></tbody></table></div>
+<p class="zh">不是另一個版本，也不一定要用；可以在填空文型的句子上，再加 1 句。</p>
+</section>
+
+<section id="explain">
+<h2>文型說明<small>較難的文型的意思與用法；不要求一定使用，需要時可以參考</small></h2>
+<h3>① 景點介紹與環景導覽</h3>
+<div class="tw"><table><thead><tr><th>文型</th><th>意思與用法</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b>〜で有名です</b></td><td>以～聞名。前面放這個地方的「特色」，例如食べ物、景色、お土産。</td><td lang="ja"><ruby>士林夜市<rt>しりんよいち</rt></ruby>は、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>です。</td></tr><tr><td lang="ja"><b>昔、〜でした。今は〜です。</b></td><td>以前是…，現在是…。用來說明景點的變化（用在有歷史變化的地方）。</td><td lang="ja"><ruby>士林官邸<rt>しりんかんてい</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>、<ruby>総統<rt>そうとう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>でした。<ruby>今<rt>いま</rt></ruby>は<ruby>公園<rt>こうえん</rt></ruby>です。</td></tr><tr><td lang="ja"><b>〜と、〜（操作のあとの結果）</b></td><td>「A と、B」：一做 A，B 就自然發生。用來說明操作之後會出現什麼。注意：B 的部分不能用「〜てください」；要請對方做事時，改成兩句：「右にドラッグしてください。洋館が見えます。」</td><td lang="ja"><ruby>右<rt>みぎ</rt></ruby>にドラッグすると、<ruby>洋館<rt>ようかん</rt></ruby>が<ruby>見<rt>み</rt></ruby>えます。</td></tr><tr><td lang="ja"><b>ご覧ください</b></td><td>「見てください」的禮貌說法，意思是「請看」。對老師、來賓說話時用這個。</td><td lang="ja"><ruby>前<rt>まえ</rt></ruby>のスクリーンをご<ruby>覧<rt>らん</rt></ruby>ください。</td></tr></tbody></table></div>
+<h3>② 推薦與 DM</h3>
+<div class="tw"><table><thead><tr><th>文型</th><th>意思與用法</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b>〜てあります</b></td><td>有人事先做好了，結果留在那裡，中文是「寫著」「放著」。和單純的「あります（有）」不同，強調「被寫上去、被放好了」。</td><td lang="ja">こちらの<ruby>DM<rt>ディーエム</rt></ruby>には、おすすめの<ruby>店<rt>みせ</rt></ruby>が<ruby>書<rt>か</rt></ruby>いてあります。</td></tr><tr><td lang="ja"><b>〜てみてください</b></td><td>請試試看。動詞的て形加上「みてください」。</td><td lang="ja">ぜひ、<ruby>食<rt>た</rt></ruby>べてみてください。</td></tr><tr><td lang="ja"><b>〜のがおすすめです</b></td><td>推薦做…。動詞的辭書形加上「のがおすすめです」。</td><td lang="ja"><ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>行<rt>い</rt></ruby>くのがおすすめです。</td></tr><tr><td lang="ja"><b>〜ので、〜</b></td><td>因為…所以…（說明理由，語氣比「から」柔和）。後面可以接請求「〜てください」，這點和「と」不同。</td><td lang="ja"><ruby>夜<rt>よる</rt></ruby>は<ruby>混<rt>こ</rt></ruby>んでいるので、<ruby>早<rt>はや</rt></ruby>めに<ruby>行<rt>い</rt></ruby>ってください。</td></tr></tbody></table></div>
+<h3>③ 進階文型</h3>
+<div class="tw"><table><thead><tr><th>文型</th><th>意思與用法</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b>〜ことができます</b></td><td>可以…、能夠…。動詞的辭書形加上「ことができます」。</td><td lang="ja"><ruby>庭園<rt>ていえん</rt></ruby>や<ruby>洋館<rt>ようかん</rt></ruby>を<ruby>見学<rt>けんがく</rt></ruby>することができます。</td></tr><tr><td lang="ja"><b>〜として有名です</b></td><td>以…的身分／角色而聞名。</td><td lang="ja"><ruby>台北<rt>たいぺい</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>する<ruby>夜市<rt>よいち</rt></ruby>として<ruby>有名<rt>ゆうめい</rt></ruby>です。</td></tr><tr><td lang="ja"><b>〜だけでなく、〜も</b></td><td>不只…，也…。</td><td lang="ja"><ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>だけでなく、<ruby>遊<rt>あそ</rt></ruby>べる<ruby>店<rt>みせ</rt></ruby>もあります。</td></tr><tr><td lang="ja"><b>〜ならではの〜</b></td><td>…才有的、獨特的…。強調「只有這個地方／這個人才有」的特色。</td><td lang="ja"><ruby>士林<rt>しりん</rt></ruby>ならではの<ruby>雰囲気<rt>ふんいき</rt></ruby>を<ruby>味<rt>あじ</rt></ruby>わえます。</td></tr><tr><td lang="ja"><b>〜はもちろん、〜も</b></td><td>…就不用說了，連…也…。</td><td lang="ja"><ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>はもちろん、<ruby>雑貨<rt>ざっか</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>も<ruby>楽<rt>たの</rt></ruby>しめます。</td></tr></tbody></table></div>
+<h3>④ 禮貌的說法與常用句</h3>
+<div class="tw"><table><thead><tr><th>文型</th><th>意思與用法</th><th>範例（含讀音）</th></tr></thead><tbody><tr><td lang="ja"><b>ご紹介します／ご紹介しています</b></td><td>「紹介します」的謙讓說法，用來向對方介紹自己做的事。「ています」表示正在做。</td><td lang="ja"><ruby>士林<rt>しりん</rt></ruby>をご<ruby>紹介<rt>しょうかい</rt></ruby>しています。</td></tr><tr><td lang="ja"><b>お受けします</b></td><td>「受けます」的謙讓說法，意思是「我們來接受／回答」。台上結語用它，請來賓到攤位提問。</td><td lang="ja">ご<ruby>質問<rt>しつもん</rt></ruby>は、ブースでお<ruby>受<rt>う</rt></ruby>けします。</td></tr><tr><td lang="ja"><b>ご清聴ありがとうございました</b></td><td>感謝對方聆聽的固定說法，用在發表的最後。</td><td lang="ja">ご<ruby>清聴<rt>せいちょう</rt></ruby>ありがとうございました！</td></tr><tr><td lang="ja"><b>〜たことがありますか</b></td><td>有沒有…過？動詞的た形加上「ことがありますか」，用來問對方的經驗。</td><td lang="ja"><ruby>士林夜市<rt>しりんよいち</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったことがありますか。</td></tr><tr><td lang="ja"><b>ご覧になりますか</b></td><td>「見ますか」的尊敬語，意思是「您要看嗎？」。邀請來賓看畫面時用，只用在對方的動作。更柔和可說「ご覧になりませんか」。</td><td lang="ja"><ruby>私<rt>わたし</rt></ruby>たちの<ruby>DM<rt>ディーエム</rt></ruby>を、ご<ruby>覧<rt>らん</rt></ruby>になりますか？</td></tr></tbody></table></div>
+</section>
+
+<section id="sample">
+<h2>完成見本<small>士林夜市的例子（附讀音）；照著模仿，把士林夜市換成自己的景點</small></h2>
+<div class="card t"><p><b>① オープニング</b></p><ul class="sample" lang="ja"><li><ruby>皆<rt>みな</rt></ruby>さま、こんにちは！</li><li><ruby>第1<rt>だいいち</rt></ruby>グループです。</li><li>テーマは「<ruby>食<rt>た</rt></ruby>べて、<ruby>歩<rt>ある</rt></ruby>いて、<ruby>士林<rt>しりん</rt></ruby>！」です。</li><li><ruby>今日<rt>きょう</rt></ruby>は、<ruby>士林<rt>しりん</rt></ruby>をご<ruby>紹介<rt>しょうかい</rt></ruby>します。</li></ul></div>
+<div class="card o"><p><b>② スポット紹介</b></p><ul class="sample" lang="ja"><li><ruby>士林夜市<rt>しりんよいち</rt></ruby>は、<ruby>剣潭駅<rt>けんたんえき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにあります。</li><li><ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>です。</li></ul></div>
+<div class="card g"><p><b>③ 環景ツアー</b></p><ul class="sample" lang="ja"><li><ruby>前<rt>まえ</rt></ruby>のスクリーンをご<ruby>覧<rt>らん</rt></ruby>ください。</li><li>ここは<ruby>夜市<rt>よいち</rt></ruby>です。にぎやかです。</li><li><ruby>右<rt>みぎ</rt></ruby>にドラッグしてください。<ruby>屋台<rt>やたい</rt></ruby>が<ruby>見<rt>み</rt></ruby>えます。</li><li><ruby>次<rt>つぎ</rt></ruby>は、もう<ruby>一<rt>ひと</rt></ruby>つの<ruby>画面<rt>がめん</rt></ruby>を<ruby>見<rt>み</rt></ruby>てください。</li></ul></div>
+<div class="card t"><p><b>④ おすすめ・DM</b></p><ul class="sample" lang="ja"><li>おすすめは、フライドチキンです。</li><li>ぜひ、<ruby>食<rt>た</rt></ruby>べてください。</li><li>この<ruby>DM<rt>ディーエム</rt></ruby>に、おすすめの<ruby>店<rt>みせ</rt></ruby>があります。</li></ul></div>
+<div class="card o"><p><b>⑤ クロージング</b></p><ul class="sample" lang="ja"><li><ruby>以上<rt>いじょう</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>発表<rt>はっぴょう</rt></ruby>を<ruby>終<rt>お</rt></ruby>わります。</li><li><ruby>皆<rt>みな</rt></ruby>さまもぜひ、<ruby>行<rt>い</rt></ruby>ってください！</li><li>ご<ruby>質問<rt>しつもん</rt></ruby>は、ブースでお<ruby>受<rt>う</rt></ruby>けします。</li><li>ご<ruby>清聴<rt>せいちょう</rt></ruby>ありがとうございました！</li></ul></div>
+<div class="card"><p><b>見本的使用方法</b></p><ol class="steps"><li>把士林夜市換成自己的景點，主題（標語）也換成自己組的</li><li>讀音請自己查自己景點的；專有名詞（地名等）的讀法有時有不同說法</li><li>這份見本只用簡短的句子；熟悉之後，可以加上連接詞（まず、次に、最後に）或進階文型</li></ol></div>
+</section>
+
+<section id="write">
+<h2>寫講稿與操作筆記<small>寫在自己的筆記本或電腦上，不用交（約 25 分鐘）；不規定句數</small></h2>
+<div class="card t"><p><b>發表者</b></p>
+<ol class="steps"><li>放進定型文（開場與結語）</li><li>把填空文型的空格，填上自己景點的內容</li><li>有餘力的話，也試試進階文型</li></ol>
+<p class="zh">不規定寫幾句，短也可以；5 分鐘裡也包含操作畫面的時間。</p></div>
+<div class="grid2">
+<div class="card g"><p><b>操作者要寫的筆記</b></p>
+<ol class="steps"><li>傳話用語</li><li>什麼時候開哪個畫面（操作手順）</li><li>攤位展示詞的一句話</li></ol></div>
+<div class="card o"><p><b>老師會檢查的三件事</b></p>
+<ol class="steps"><li>です・ます 語氣統一</li><li>一句話能一口氣說完</li><li>漢字標上讀音（士林＝しりん／官邸＝かんてい／蔣介石＝しょうかいせき 等）</li></ol></div>
+</div>
+</section>
+
+<section id="practice">
+<h2>對稿練習<small>約 20 分鐘</small></h2>
+<ol class="steps jp">
+<li><b>發表者出聲念出來</b>　操作者在旁邊聽</li>
+<li><b>標出斷句和讀音</b>　換氣的地方畫「/」，漢字標上讀音</li>
+<li><b>發表者和操作者一起走一遍</b>　練習暗號，計時（目標 5 分鐘）</li>
+<li><b>全員練習攤位展示詞</b>　兩人一組，一人當攤位、一人當客人</li>
+<li><b>錄音聽聽看</b>　確認自己的速度和發音</li>
+</ol>
+</section>
+
+<section id="rehearsal">
+<h2>彩排規則<small>每組 5 分鐘發表（兩人發表的組 7 分鐘）＋1.5 分鐘回饋＋1 分鐘換組</small></h2>
+<div class="grid2">
+<div class="card t"><p><b>每組約 8 分鐘</b></p><p>上台的人：發表者＋操作者<br>發表 5 分鐘（兩人發表的組 7 分鐘）／回饋 1.5 分鐘／換組 1 分鐘</p></div>
+<div class="card o"><p><b>聽的人看三件事</b></p><p>① 聽不聽得懂　② 視線（有沒有抬起頭）　③ 聲音與笑容</p></div>
+</div>
+<div class="card g"><p><b>回饋的方式</b></p><p class="jp">一個優點 ＋ 一個下一步</p>
+<p class="zh">例：「聲音很大很好懂。下次可以再說慢一點。」</p></div>
+</section>
+
+<section id="wrap">
+<h2>總結：往 12/9 前進</h2>
+<ul class="jp">
+<li>把今天的定型文，換成自己的話來用</li>
+<li>先決定標語，讓開場和結語前後呼應</li>
+<li>發表者多出聲練習，操作者多確認操作手順</li>
+<li>事先確認電腦（環景×2、DM×1）的操作</li>
+<li><b>12/9　12:00 開展！預計 11:30 前後可入場設置</b></li>
+<li>12:00–14:40 攤位展示＋發表／14:40 結業式／地點：東吳大學外雙溪校區 R0210</li>
+</ul>
+</section>
+
+
+
+<footer>日語導覽人員培訓課程　115學年度｜12/5 口說演練</footer>
+</div>
+<script>
+(function(){
+  var body=document.body;
+  function setLevel(v){
+    body.setAttribute('data-level',v);
+    document.querySelectorAll('.picker button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-pick')===v?'true':'false')});
+    try{localStorage.setItem('lv125',v)}catch(e){}
+  }
+  document.querySelectorAll('.picker button').forEach(function(b){b.addEventListener('click',function(){setLevel(b.getAttribute('data-pick'))})});
+  try{var s=localStorage.getItem('lv125'); if(s&&/^(all|1|2|3|4)$/.test(s)) setLevel(s)}catch(e){}
+  function t(){ if(location.hash==='#teacher') body.classList.add('is-teacher'); else body.classList.remove('is-teacher'); }
+  window.addEventListener('hashchange',t); t();
+})();
+</script>
+</body>
+</html>
